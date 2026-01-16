@@ -8,8 +8,8 @@
 <body>
     <h1>Caculator</h1>
     <form action="" method="post">
-        Height: <input type="text" name="val1" size=10>
-        Weight: <input type="text" name="val2" size=10>
+        Input 1: <input type="text" name="val1" size=10>
+        Input 2: <input type="text" name="val2" size=10>
         <hr />
         Calculation:<br />
 
